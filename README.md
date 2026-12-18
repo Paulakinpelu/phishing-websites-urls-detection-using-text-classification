@@ -49,7 +49,7 @@ Please cite this software using `CITATION.cff`, or:
 @software{akinpelu_phishing_url_detection,
   author = {Akinpelu, Paul},
   title = {Phishing Websites / URLs Detection using Text Classification},
-  url = {https://github.com/Paulakinpelu/phishing-websites-urls-detection-using-text-classification}
+  url = {https://github.com/Paulakinpelu/phishing-websites-urls-detection-using-text-classification}, doi = {10.5281/zenodo.25366683}
 }
 ```
 
