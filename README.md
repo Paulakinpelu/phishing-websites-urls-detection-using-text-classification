@@ -10,24 +10,25 @@ Author: **Paul Akinpelu** (Burton, United Kingdom)
 
 ## Overview
 
-Text-classification approach to detecting phishing websites and URLs, using the labelled URL datasets in this repository.
+URL feature extraction and text-classification approach to detecting phishing websites and URLs, using the labelled URL datasets in this repository.
 
 ## Repository structure
 
 | Path | Description |
 |---|---|
-| `Phishing_websites_URLs_detection_using_text_classification.ipynb` | Main notebook |
-| `phishing_site_urls.csv` | Labelled phishing / legitimate URLs |
-| `url_dataset.csv` | URL dataset |
+| `Phishing_Websites_Detention_URL_Feature_Extraction.ipynb` | Main notebook: URL feature extraction and classification |
+| `Feature_URL.csv` | Extracted URL features |
+| `online-valid_URLs.csv` | Valid URLs dataset |
 | `requirements.txt` | Python dependencies |
 | `CITATION.cff` | Citation metadata |
 | `LICENSE` | MIT licence |
+| `results/` | Results tables and figures (stated values only) |
 
 ## How to run
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook Phishing_websites_URLs_detection_using_text_classification.ipynb
+jupyter notebook Phishing_Websites_Detention_URL_Feature_Extraction.ipynb
 ```
 
 Then run the cells in order, from the repository root so the CSV paths resolve.
@@ -36,8 +37,8 @@ Then run the cells in order, from the repository root so the CSV paths resolve.
 
 | Item | Stated result |
 |---|---|
-| Task | Binary text classification of phishing vs legitimate URLs |
-| Data | `phishing_site_urls.csv`, `url_dataset.csv` |
+| Task | Classification of phishing vs legitimate URLs from extracted features |
+| Data | `Feature_URL.csv`, `online-valid_URLs.csv` |
 | Quantitative results | _To be added — no metric values were stated in this README; none have been invented. Please supply the notebook outputs to populate this table and any figures._ |
 
 ## Citation
