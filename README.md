@@ -56,3 +56,9 @@ Please cite this software using `CITATION.cff`, or:
 ## Licence
 
 MIT — see `LICENSE`.
+
+## Run in Google Colab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Paulakinpelu/phishing-websites-urls-detection-using-text-classification/blob/main/Phishing_Websites_Detention_URL_Feature_Extraction.ipynb)
+
+This opens the latest notebook from the `main` branch on GitHub. In Colab, clone the repository first so the CSV data paths resolve, and install `requirements.txt`.
