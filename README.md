@@ -62,3 +62,21 @@ MIT — see `LICENSE`.
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Paulakinpelu/phishing-websites-urls-detection-using-text-classification/blob/main/Phishing_Websites_Detention_URL_Feature_Extraction.ipynb)
 
 This opens the latest notebook from the `main` branch on GitHub. In Colab, clone the repository first so the CSV data paths resolve, and install `requirements.txt`.
+
+## Publication
+
+- Word count: 654 words
+- Coding: included
+- Visualisations: included
+
+Word count visualisation (stated data only):
+
+```text
+654 words | ████████████████████████████████████████████████████
+```
+
+### Reference (APA 7th edition)
+
+Akinpelu, P. (2026). *Phishing website URL detection using text classification: A reproducible notebook and feature-extraction pipeline* [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25366683
+
+Save back from Colab with **File → Save a copy in GitHub** to this repository, so GitHub remains the single source of truth.
