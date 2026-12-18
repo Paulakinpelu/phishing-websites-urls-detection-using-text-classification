@@ -1,13 +1,57 @@
-- 👋 Hi, I’m @Paulakinpelu
-- 👀 I’m interested in Machine Learning, DevOps, ML & AI Engineering,  Data Analysis and Pythons
-- I am currently doing my MSc in Artificial Intelligence at the University of Salford, United Kingdom.
-- 🌱 I’m currently owning couples of certifications on Microsoft, Google, AWS Developers Series with Edx and others.
-- 💞️ I’m looking to collaborate on Data Engineering/Data Analysis/DevOps Engineering Projects
-- 📫 How to reach me . 
-You can reach me through my email address 'paulakinpelu@yahoo.com'
-For more details about me, kindly reach 🙏 out to my LinkedIn profile below:
-https://www.linkedin.com/in/paul-a-8a91b820
-<!---
-Paulakinpelu/Paulakinpelu is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+# Phishing Websites / URLs Detection using Text Classification
+
+Author: **Paul Akinpelu** (Burton, United Kingdom)
+
+- Homepage: https://paulakinpelu.github.io/
+- Google Scholar: https://scholar.google.com/citations?user=SHcDA0QAAAAJ&hl=en
+- ORCID: https://orcid.org/0009-0007-4489-5642
+- ResearchGate: https://www.researchgate.net/profile/Paul-Akinpelu
+- Academia.edu: https://salford.academia.edu/PaulAkinpelu
+
+## Overview
+
+Text-classification approach to detecting phishing websites and URLs, using the labelled URL datasets in this repository.
+
+## Repository structure
+
+| Path | Description |
+|---|---|
+| `Phishing_websites_URLs_detection_using_text_classification.ipynb` | Main notebook |
+| `phishing_site_urls.csv` | Labelled phishing / legitimate URLs |
+| `url_dataset.csv` | URL dataset |
+| `requirements.txt` | Python dependencies |
+| `CITATION.cff` | Citation metadata |
+| `LICENSE` | MIT licence |
+
+## How to run
+
+```bash
+pip install -r requirements.txt
+jupyter notebook Phishing_websites_URLs_detection_using_text_classification.ipynb
+```
+
+Then run the cells in order, from the repository root so the CSV paths resolve.
+
+## Results
+
+| Item | Stated result |
+|---|---|
+| Task | Binary text classification of phishing vs legitimate URLs |
+| Data | `phishing_site_urls.csv`, `url_dataset.csv` |
+| Quantitative results | _To be added — no metric values were stated in this README; none have been invented. Please supply the notebook outputs to populate this table and any figures._ |
+
+## Citation
+
+Please cite this software using `CITATION.cff`, or:
+
+```bibtex
+@software{akinpelu_phishing_url_detection,
+  author = {Akinpelu, Paul},
+  title = {Phishing Websites / URLs Detection using Text Classification},
+  url = {https://github.com/Paulakinpelu/phishing-websites-urls-detection-using-text-classification}
+}
+```
+
+## Licence
+
+MIT — see `LICENSE`.
