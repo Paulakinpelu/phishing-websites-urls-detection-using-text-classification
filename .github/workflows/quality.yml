@@ -1,0 +1,22 @@
+name: Quality
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install quality tools
+        run: pip install ruff pytest
+      - name: Lint
+        run: ruff check tests
+      - name: Format check
+        run: ruff format --check tests
+      - name: Tests
+        run: pytest -q
