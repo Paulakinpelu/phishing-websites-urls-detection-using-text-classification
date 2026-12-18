@@ -1,0 +1,31 @@
+name: test
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate notebook, compile cells, check data files
+        run: |
+          python - <<'PY'
+          import csv, json, pathlib
+          nb = json.loads(pathlib.Path('Phishing_websites_URLs_detection_using_text_classification.ipynb').read_text())
+          cells = [c for c in nb['cells'] if c.get('cell_type') == 'code']
+          print(f'{len(cells)} code cells')
+          for i, cell in enumerate(cells):
+              src = ''.join(cell.get('source', []))
+              lines = [l for l in src.splitlines() if not l.lstrip().startswith(('%', '!'))]
+              compile('\n'.join(lines), f'cell-{i}', 'exec')
+          for name in ('phishing_site_urls.csv', 'url_dataset.csv'):
+              with open(name, newline='', encoding='utf-8', errors='replace') as f:
+                  print(name, next(csv.reader(f)))
+          print('Notebook compiles and data files are readable')
+          PY
+      - name: Check standard files exist
+        run: test -f README.md && test -f CITATION.cff && test -f LICENSE && test -f requirements.txt
