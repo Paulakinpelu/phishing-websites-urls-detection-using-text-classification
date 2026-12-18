@@ -15,9 +15,7 @@ def test_notebook_is_valid_json_with_cells() -> None:
 
 
 def test_dataset_has_header_and_rows() -> None:
-    with (ROOT / "Phishing_URL_Feature_Dataset.csv").open(
-        newline="", encoding="utf-8"
-    ) as handle:
+    with (ROOT / "Feature_URL.csv").open(newline="", encoding="utf-8") as handle:
         rows = list(csv.reader(handle))
     assert len(rows) > 1
     assert all(rows[0])
