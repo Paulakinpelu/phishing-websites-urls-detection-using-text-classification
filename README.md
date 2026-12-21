@@ -80,3 +80,9 @@ Word count visualisation (stated data only):
 Akinpelu, P. (2026). *Phishing website URL detection using text classification: A reproducible notebook and feature-extraction pipeline* [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25366683
 
 Save back from Colab with **File → Save a copy in GitHub** to this repository, so GitHub remains the single source of truth.
+
+## ♥ Support
+
+[![♥ Support](https://img.shields.io/badge/%E2%99%A5_Support-Paulakinpelu-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Paulakinpelu)
+
+If this project helps you, please consider sponsoring @Paulakinpelu on GitHub Sponsors.
